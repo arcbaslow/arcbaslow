@@ -23,7 +23,6 @@ Read an [example session](https://github.com/arcbaslow/pulsecheck/blob/main/exam
 ## Other tools
 
 - [Figma Taxonomy Gen](https://github.com/arcbaslow/figma-taxonomy-gen) turns interactive Figma elements into a draft tracking plan and checks for design changes. [Try the included fixture](https://github.com/arcbaslow/figma-taxonomy-gen#quick-start) without a Figma account.
-- [GTM Diff](https://github.com/arcbaslow/gtm-diff) compares Google Tag Manager exports, removing ID and metadata noise from the review. [Run the local example](https://github.com/arcbaslow/gtm-diff#quick-start) without Google credentials.
 - [Google Analytics Agent](https://github.com/arcbaslow/google-analytics-agent) inspects GA4 data quality, funnels and property configuration through a Python CLI and MCP server.
 - [Google Ads Agents](https://github.com/arcbaslow/google-ads-agents) checks campaigns, conversion tracking and budget pacing, with explicit commands for applying reviewed changes.
 - [Meta Ads Agents](https://github.com/arcbaslow/meta-ads-agents) reads campaign performance, creative fatigue and Pixel/CAPI event health. It does not change the account.
