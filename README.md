@@ -25,7 +25,7 @@ Read an [example session](https://github.com/arcbaslow/pulsecheck/blob/main/exam
 - [Figma Taxonomy Gen](https://github.com/arcbaslow/figma-taxonomy-gen) turns interactive Figma elements into a draft tracking plan and checks for design changes. [Try the included fixture](https://github.com/arcbaslow/figma-taxonomy-gen#quick-start) without a Figma account.
 - [Google Analytics Agent](https://github.com/arcbaslow/google-analytics-agent) inspects GA4 data quality, funnels and property configuration through a Python CLI and MCP server.
 - [Google Ads Agents](https://github.com/arcbaslow/google-ads-agents) checks campaigns, conversion tracking and budget pacing, with explicit commands for applying reviewed changes.
-- [Meta Ads Agents](https://github.com/arcbaslow/meta-ads-agents) reads campaign performance, creative fatigue and Pixel/CAPI event health. It does not change the account.
+- [Meta Ads Agents](https://github.com/arcbaslow/meta-ads-agents) reads campaign performance, creative fatigue and Pixel/CAPI event health. Its command-line scripts only read; optional MCP tools create paused campaigns and ad sets, change budgets and bids, and never activate anything.
 - [Search Console Agent](https://github.com/arcbaslow/google-search-console-agent) investigates search performance, indexing and page experience.
 
 Setup instructions, examples, tests and license information live in each repository. The taxonomy and audit demos use synthetic data.
